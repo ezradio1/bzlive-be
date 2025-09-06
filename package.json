@@ -1,0 +1,17 @@
+{
+  "name": "bzlive-be",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "ableton-js": "^3.7.1",
+    "ws": "^8.18.3"
+  }
+}
